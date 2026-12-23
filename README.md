@@ -191,7 +191,13 @@ pas éligibles aux étoiles des résultats enrichis Google, même issus d'une pl
 
 ## À faire sur la fiche Google
 
-Au 8 octobre 2026, récupération de l'ancienne fiche et traitement d'un doublon en
+**Au 23 décembre 2026 :** Google (recherche et Maps, sans compte) n'affiche plus que la nouvelle
+fiche « Saint-Cyr Services », identifiant `ChIJASuT0rGlAqcRARvQ3yIsCFY`, 1 avis. L'ancienne
+n'apparaît plus, mais la réponse de Google sur le doublon reste à confirmer. Le lien du site
+pointe vers la nouvelle fiche. Lien direct d'avis (QR code) :
+https://search.google.com/local/writereview?placeid=ChIJASuT0rGlAqcRARvQ3yIsCFY
+
+État précédent, au 8 octobre 2026 : récupération de l'ancienne fiche et traitement d'un doublon en
 attente auprès de Google. Ne pas créer une autre fiche, supprimer la fiche historique
 ou diffuser un QR code d'avis avant identification de la fiche à conserver. Les actions
 suivantes s'appliqueront une fois l'accès rétabli.
