@@ -37,6 +37,11 @@
   ],
   "redirects": [
     {
+      "source": "/avis",
+      "destination": "https://search.google.com/local/writereview?placeid=ChIJASuT0rGlAqcRARvQ3yIsCFY",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "has": [
         {

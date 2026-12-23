@@ -73,6 +73,8 @@ prestations/                   une page par prestation
   gazon-pelouse.html
   plantation-massifs.html
   piscine-terrasses.html
+  debroussaillage.html         sources : arrêté préfectoral DDTM34-2025-04-15800, Service-Public
+  paysagiste-montpellier.html  création de jardin, renvoie vers les autres prestations
   entretien-jardin.html
 mentions-legales.html
 conseils/
@@ -190,6 +192,9 @@ structurées : pour une entreprise locale, les avis sur sa propre entreprise ne 
 pas éligibles aux étoiles des résultats enrichis Google, même issus d'une plateforme tierce.
 
 ## À faire sur la fiche Google
+
+`https://www.saint-cyr-services.fr/avis` redirige vers le formulaire d’avis Google (`vercel.json`).
+C’est l’adresse à mettre dans les QR codes imprimés : si la fiche change, modifier seulement la redirection.
 
 **Au 23 décembre 2026 :** Google (recherche et Maps, sans compte) n'affiche plus que la nouvelle
 fiche « Saint-Cyr Services », identifiant `ChIJASuT0rGlAqcRARvQ3yIsCFY`, 1 avis. L'ancienne
